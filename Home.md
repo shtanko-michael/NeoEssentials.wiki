@@ -6,7 +6,7 @@
 
 Эта вкладка Wiki — только оглавление. Таблицы команд, прав и конфигов сюда не копируются, чтобы не разъехаться с кодом.
 
-В справочнике сейчас: **273** команд, **367** узлов прав, **772** ключей конфига в 12 файлах, **9** языков. На сайте клавиша `/` открывает поиск.
+В справочнике сейчас: **273** команд, **376** узлов прав, **774** ключей конфига в 12 файлах, **9** языков. На сайте клавиша `/` открывает поиск.
 
 ## Начало
 
@@ -16,7 +16,7 @@
 ## Справочник
 
 - **[Все команды](https://shtanko-michael.github.io/NeoEssentials/commands/)** — синтаксис, алиасы и узел права, который мод проверяет на самом деле.
-- **[Права](https://shtanko-michael.github.io/NeoEssentials/permissions/)** — каждый узел из реестра и значение по умолчанию.
+- **[Права](https://shtanko-michael.github.io/NeoEssentials/permissions/)** — каждый узел из реестра; при requireExplicitGrant defaultValue сам не грант.
 - **[Конфигурация](https://shtanko-michael.github.io/NeoEssentials/config/)** — каждый ключ из JSON-файлов, которые мод кладёт на сервер.
 - **[Локализация](https://shtanko-michael.github.io/NeoEssentials/localization/)** — покрытие встроенных языков и как задать язык сервера.
 
@@ -39,7 +39,7 @@
 - **[Таблист](https://shtanko-michael.github.io/NeoEssentials/systems/tablist/)** — Анимированные шапка и подвал, hex-цвета, градиенты, сортировка по группам.
 - **[Ящики](https://shtanko-michael.github.io/NeoEssentials/systems/crates/)** — Ящики с взвешенными наградами, ключи, физические блоки и анимация открытия.
 - **[Votifier](https://shtanko-michael.github.io/NeoEssentials/systems/votifier/)** — Приём голосов с мониторингов по протоколам V1 (RSA) и V2 (NuVotifier).
-- **[Система прав](https://shtanko-michael.github.io/NeoEssentials/systems/permissions/)** — Группы, префиксы, wildcard-узлы, внешние провайдеры LuckPerms и FTB Ranks.
+- **[Система прав](https://shtanko-michael.github.io/NeoEssentials/systems/permissions/)** — Группы, префиксы, wildcard, LuckPerms/FTB. Поставка: явная выдача, registry-default не грант.
 - **[Веб-панель](https://shtanko-michael.github.io/NeoEssentials/systems/dashboard/)** — Установка, вход, привязка аккаунта через Discord и внешний режим размещения.
 - **[Подключение панели](https://shtanko-michael.github.io/NeoEssentials/systems/dashboard-connectivity/)** — Внутренний и внешний режимы, webDashboard.mode и разбор проблем со связью.
 - **[Локализация](https://shtanko-michael.github.io/NeoEssentials/systems/localization/)** — Выбор языка сервера, свои переводы и переопределение отдельных строк.
