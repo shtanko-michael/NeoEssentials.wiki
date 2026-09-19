@@ -13,6 +13,11 @@
 - **[Обзор](https://shtanko-michael.github.io/NeoEssentials/)** — что это за форк и чем справочник отличается от апстрима ZeroG.
 - **[Быстрый старт](https://shtanko-michael.github.io/NeoEssentials/quickstart/)** — установка, первые настройки и выдача прав.
 
+## Последние изменения
+
+- **[Личные сообщения и TAB](https://shtanko-michael.github.io/NeoEssentials/quickstart/)** — /me — алиас личного сообщения; ники в базовых командах подсказываются по Tab.
+- **[Сохранение /fly и /god](https://shtanko-michael.github.io/NeoEssentials/systems/utility/)** — включённые состояния сохраняются по UUID и возвращаются после входа при сохранённом праве.
+
 ## Справочник
 
 - **[Все команды](https://shtanko-michael.github.io/NeoEssentials/commands/)** — синтаксис, алиасы и узел права, который мод проверяет на самом деле.
