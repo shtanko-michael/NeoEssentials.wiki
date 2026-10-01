@@ -16,6 +16,8 @@
 ## Последние изменения
 
 - **[Защита платных зон](https://shtanko-michael.github.io/NeoEssentials/systems/teleportation/)** — если в RegionGuard у региона стоит `teleport-escape deny`, NeoEssentials не создаёт там `/sethome`, не выполняет TPA с посадкой в зоне и не даёт `/back` вернуться в неё. Настройка флага доступна только OP или с `regionguard.admin.flag.teleport-escape`.
+- **[Команды без учёта регистра](https://shtanko-michael.github.io/NeoEssentials/systems/utility/)** — корневые команды NeoEssentials и их алиасы можно вводить как /HOME, /Home или /home; аргументы и подкоманды не меняются.
+- **[Русская справка RegionGuard](https://shtanko-michael.github.io/NeoEssentials/systems/utility/)** — в /help каждая из 17 веток /rg показывает своё русское описание, включая claim, list и flag clear.
 - **[Личные сообщения и TAB](https://shtanko-michael.github.io/NeoEssentials/quickstart/)** — /me — алиас личного сообщения; ники в базовых командах подсказываются по Tab.
 - **[Сохранение /fly и /god](https://shtanko-michael.github.io/NeoEssentials/systems/utility/)** — включённые состояния сохраняются по UUID и возвращаются после входа при сохранённом праве.
 
